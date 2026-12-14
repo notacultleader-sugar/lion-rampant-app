@@ -1,60 +1,60 @@
 {
   "source": "https://www.lionrampantpub.com/",
-  "updated": "2026-10-20T04:39-07:00",
+  "updated": "2026-12-14T00:56-07:00",
   "events": [
     {
-      "date": "2026-10-23",
-      "title": "The 11th Hour",
+      "date": "2026-12-18",
+      "title": "The Johnny Carson Band!",
       "desc": "MUSIC BINGO",
       "kind": "live"
     },
     {
-      "date": "2026-10-24",
+      "date": "2026-12-19",
       "title": "Music Bingo",
-      "desc": "Wharf Rats - Halloween!",
+      "desc": "Wharf Rats - Boxing Day Pajama Party!",
       "kind": "game"
     },
     {
-      "date": "2026-10-30",
-      "title": "Wharf Rats - Halloween!",
-      "desc": "KARAOKE NIGHT",
+      "date": "2026-12-26",
+      "title": "Wharf Rats - Boxing Day Pajama Party!",
+      "desc": "NEW YEARS EVE with P.A. & The Two Tones!",
       "kind": "live"
     },
     {
-      "date": "2026-10-31",
-      "title": "Karaoke Night",
-      "desc": "Johnny Carson Band",
-      "kind": "game"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Johnny Carson Band",
+      "date": "2026-12-31",
+      "title": "NEW YEARS EVE with P.A. & The Two Tones!",
       "desc": "MUSIC BINGO",
       "kind": "live"
     },
     {
-      "date": "2026-11-07",
+      "date": "2027-01-02",
       "title": "Music Bingo",
-      "desc": "One Hit Away",
-      "kind": "game"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "One Hit Away",
-      "desc": "KARAOKE NIGHT",
-      "kind": "live"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "Karaoke Night",
       "desc": "Tom Morrissey & Friends",
       "kind": "game"
     },
     {
-      "date": "2026-11-20",
+      "date": "2027-01-08",
       "title": "Tom Morrissey & Friends",
-      "desc": "",
+      "desc": "KARAOKE NIGHT",
       "kind": "live"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Karaoke Night",
+      "desc": "Levi Lawson!",
+      "kind": "game"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Levi Lawson!",
+      "desc": "MUSIC BINGO",
+      "kind": "live"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Music Bingo",
+      "desc": "",
+      "kind": "game"
     }
   ]
 }
