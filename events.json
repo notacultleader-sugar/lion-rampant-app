@@ -1,31 +1,7 @@
 {
   "source": "https://www.lionrampantpub.com/",
-  "updated": "2026-12-14T00:56-07:00",
+  "updated": "2027-01-01T01:22-07:00",
   "events": [
-    {
-      "date": "2026-12-18",
-      "title": "The Johnny Carson Band!",
-      "desc": "MUSIC BINGO",
-      "kind": "live"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Music Bingo",
-      "desc": "Wharf Rats - Boxing Day Pajama Party!",
-      "kind": "game"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Wharf Rats - Boxing Day Pajama Party!",
-      "desc": "NEW YEARS EVE with P.A. & The Two Tones!",
-      "kind": "live"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "NEW YEARS EVE with P.A. & The Two Tones!",
-      "desc": "MUSIC BINGO",
-      "kind": "live"
-    },
     {
       "date": "2027-01-02",
       "title": "Music Bingo",
@@ -55,6 +31,30 @@
       "title": "Music Bingo",
       "desc": "",
       "kind": "game"
+    },
+    {
+      "date": "2027-12-18",
+      "title": "The Johnny Carson Band!",
+      "desc": "MUSIC BINGO",
+      "kind": "live"
+    },
+    {
+      "date": "2027-12-19",
+      "title": "Music Bingo",
+      "desc": "Wharf Rats - Boxing Day Pajama Party!",
+      "kind": "game"
+    },
+    {
+      "date": "2027-12-26",
+      "title": "Wharf Rats - Boxing Day Pajama Party!",
+      "desc": "NEW YEARS EVE with P.A. & The Two Tones!",
+      "kind": "live"
+    },
+    {
+      "date": "2027-12-31",
+      "title": "NEW YEARS EVE with P.A. & The Two Tones!",
+      "desc": "MUSIC BINGO",
+      "kind": "live"
     }
   ]
 }
